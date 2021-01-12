@@ -6,7 +6,7 @@
         </div>
 
         <div class="mb-6">
-            <dropdown :options="topics" v-model="topic" placeholder="Select dev stack" :multiple="true" :searchable="false" class="mt-8">
+            <dropdown :options="topics" v-model="topic" placeholder="Select dev stack" :multiple="false" :searchable="false" class="mt-8">
             </dropdown>
         </div>
 
@@ -71,4 +71,11 @@ export default {
     }
 }
 </script>
+```
+
+```html
+//dropdown scoped-slot
+<template v-slot:option="{ option }">
+   {{ option.label }}
+</template
 ```
