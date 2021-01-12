@@ -74,7 +74,7 @@ export default {
 ```
 
 ```html
-//dropdown scoped-slot
+<!--dropdown scoped-slot -->
 <template v-slot:option="{ option }">
    {{ option.label }}
 </template
