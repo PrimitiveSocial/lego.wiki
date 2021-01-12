@@ -79,3 +79,8 @@ export default {
    {{ option.label }}
 </template
 ```
+
+```javascript
+// inline imports
+import VIcon from '@primitivesocial/lego/src/components/VIcon.vue'
+```
